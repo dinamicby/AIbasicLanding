@@ -1,0 +1,26 @@
+{
+  "templateType": "rules-first-ai-boilerplate",
+  "product": {
+    "name": "AI Presentation Landing Generator",
+    "supportsOrientation": ["vertical", "horizontal"],
+    "contentSource": ["user_prompt", "user_text", "user_images"],
+    "outputFocus": ["presentation_landing", "seo_metadata", "responsive_ui"]
+  },
+  "stack": {
+    "framework": "nextjs-app-router",
+    "ui": "react",
+    "language": "typescript-strict",
+    "styling": "tailwindcss",
+    "primitives": "radix-ui",
+    "runtime": "docker-compose"
+  },
+  "docs": {
+    "entrypoint": "docs/INDEX.md",
+    "mustUpdateAfterChanges": ["docs/CHANGELOG.md", "docs/DECISIONS.md"]
+  },
+  "agentGuardrails": {
+    "tokenEfficiency": true,
+    "boundedRepositoryScan": true,
+    "docFirstWorkflow": true
+  }
+}

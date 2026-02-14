@@ -1,0 +1,32 @@
+{
+  "name": "ai-presentation-landing-boilerplate",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Rules-first boilerplate for AI-generated Next.js presentation landing sites.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down",
+    "docker:logs": "docker compose logs -f app",
+    "docker:shell": "docker compose exec app sh"
+  },
+  "dependencies": {
+    "@radix-ui/react-slot": "latest",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "autoprefixer": "latest",
+    "postcss": "latest",
+    "tailwindcss": "latest",
+    "typescript": "latest"
+  }
+}

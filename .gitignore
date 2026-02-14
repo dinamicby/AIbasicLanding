@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# next
+.next/
+out/
+
+# production
+dist/
+build/
+
+# misc
+.DS_Store
+*.log
+coverage/
+
+# local env
+.env
+.env.local
+.env.*.local

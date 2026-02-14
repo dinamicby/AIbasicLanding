@@ -1,0 +1,21 @@
+---
+description: Enforce documentation-first workflow
+globs:
+  - "**/*"
+alwaysApply: true
+---
+
+# Documentation First
+
+Before writing code:
+
+1. Read `docs/INDEX.md`.
+2. Read required core docs from the index.
+3. If missing constraints exist, update docs first.
+4. Follow container execution rules in `docs/DEV_ENV.md`.
+
+After writing code:
+
+1. Update `docs/CHANGELOG.md`.
+2. Update affected documents.
+3. Record major decisions in `docs/DECISIONS.md`.

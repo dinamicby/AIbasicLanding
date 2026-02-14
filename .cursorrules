@@ -1,0 +1,10 @@
+# Cursor Rules (Fallback)
+
+- Read `docs/INDEX.md` before implementation.
+- Follow `docs/PRODUCT_SCOPE.md`, `docs/STACK.md`, `docs/WORKFLOW.md`, and `docs/CONTENT_PIPELINE.md`.
+- Follow Docker execution rules in `docs/DEV_ENV.md`.
+- Stay inside this repository; do not scan unrelated repositories.
+- Use minimal-token workflow: targeted reads, concise responses, no repeated dumps.
+- Update docs after meaningful changes (`docs/CHANGELOG.md` and relevant docs).
+- Keep boilerplate generic and reusable.
+- Default stack: Next.js + React + TypeScript + Tailwind + Radix UI.

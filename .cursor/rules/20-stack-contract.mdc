@@ -1,0 +1,24 @@
+---
+description: Lock core technology decisions for generated projects
+globs:
+  - "**/*"
+alwaysApply: true
+---
+
+# Stack Contract
+
+Use this stack unless the user explicitly overrides it:
+
+- Next.js (App Router)
+- React
+- TypeScript (strict)
+- Tailwind CSS
+- Radix UI
+- Docker + Docker Compose runtime
+
+Generated solutions should support:
+
+- presentation-style sections (vertical/horizontal)
+- prompt-driven content structure
+- user-provided images in `public/`
+- SEO metadata generation

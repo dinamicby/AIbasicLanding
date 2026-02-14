@@ -1,0 +1,15 @@
+---
+description: Core operating rules for this boilerplate
+globs:
+  - "**/*"
+alwaysApply: true
+---
+
+# Cursor Core Behavior
+
+- Work only inside this repository.
+- Do not scan unrelated repositories or parent folders.
+- Keep outputs concise and action-oriented.
+- Use targeted search/read commands; avoid broad full-tree scans.
+- Treat docs as source-of-truth before implementation.
+- Use Docker-first workflow for dev/build/test commands.

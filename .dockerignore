@@ -1,0 +1,10 @@
+node_modules
+.next
+dist
+build
+coverage
+.git
+.DS_Store
+*.log
+tmp
+temp
